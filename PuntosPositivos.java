@@ -1,4 +1,3 @@
-package ejercicio;
 
 import java.util.Scanner;
 
